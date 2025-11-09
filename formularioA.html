@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulario A - POST</title>
+</head>
+<body>
+    <h2>Datos Personales (POST)</h2>
+    <form action="procesarA.php" method="post">
+        Nombre: <input type="text" name="nombre" required><br><br>
+        Apellido: <input type="text" name="apellido" required><br><br>
+        Edad: <input type="number" name="edad" required><br><br>
+        Direccion: <input type="text" name="direccion" required><br><br>
+        Telefono: <input type="text" name="telefono" required><br><br>
+        Email: <input type="email" name="email" required><br><br>
+
+        Genero:
+        <input type="radio" name="genero" value="masculino"> Masculino
+        <input type="radio" name="genero" value="femenino"> Femenino<br><br>
+
+        Idiomas:<br>
+        <input type="checkbox" name="idiomas[]" value="español"> Espanyol
+        <input type="checkbox" name="idiomas[]" value="inglés"> Ingles
+        <input type="checkbox" name="idiomas[]" value="francés"> Frances
+        <input type="checkbox" name="idiomas[]" value="alemán"> Aleman
+        <input type="checkbox" name="idiomas[]" value="italiano"> Italiano<br><br>
+
+        <input type="submit" value="Enviar">
+    </form>
+    
+    <p><a href="formularioA-get.html">Probar con GET</a></p>
+</body>
+</html>
